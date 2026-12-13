@@ -168,8 +168,6 @@ async function build(family) {
   const header = (parent) => {
     const h = parent.addStack();
     h.centerAlignContent();
-    const ico = h.addText("🍽 ");
-    ico.font = Font.systemFont(11);
     const title = h.addText(`${fmt(kcal)} / ${fmt(goals.kcal)} kcal`);
     title.font = Font.boldSystemFont(12);
     title.textColor = C.kcal;
